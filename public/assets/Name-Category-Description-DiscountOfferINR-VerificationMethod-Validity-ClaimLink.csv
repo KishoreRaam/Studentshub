@@ -1,5 +1,5 @@
 title,category,description,DiscountOffer,VerificationMethod,validity,claimlink,isActive
-StudentGithub Pack,Learning,"Github offers wide range of benfits , from coding to learning to deploying ",See details,Studentemail,4 years (renewable),https://education.github.com/pack,True
+StudentGithub Pack,Learning,"Github offers wide range of benfits , from coding to learning to deploying ",See details,Studentemail,4 years (renewable),https://education.github.com/pack,False
 Apple Music,Entertainment,"Ad-free music, downloads",See details,"Studentemail ",While enrolled,https://www.apple.com/in/apple-music/,True
 Amazon Prime Student,Entertainment,"Prime Video, Music, Delivery",See details,Studentemail,4 years (renewable),https://www.amazon.in/prime/student,False
 Disney+ Hotstar,Entertainment,"Movies, TV, sports streaming",See details,"SheerID ",While enrolled,https://www.hotstar.com/in/,True
@@ -34,5 +34,5 @@ Pizza Hut,Food/Dining,"Pizza, combos",See details,Studentemail,While enrolled,ht
 Domino’s Pizza,Food/Dining,"Pizza, combos, meals",See details,Studentemail,While enrolled,https://www.dominos.co.in/,True
 McDonald’s,Food/Dining,Meals/snacks,See details,Studentemail,While enrolled,https://www.mcdonaldsindia.com/,True
 Croma,Hardware,Electronics/Accessories,See details,Studentemail,While enrolled,https://www.croma.com/,False
-Nykaa,Wellbeign,Beauty & personal care,See details,Studentemail,While enrolled,https://www.nykaa.com/,True
+Nykaa,Wellbeign,Beauty & personal care,See details,Studentemail,While enrolled,https://www.nykaa.com/,False
 BookMyShow,Entertainment,Movie/event tickets,See details,Studentemail,While enrolled,https://in.bookmyshow.com/,False
