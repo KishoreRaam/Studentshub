@@ -32,7 +32,7 @@ British Airways,Travel,Int’l flights,See details,"Studentemail ",While enrolle
 Emirates,Travel,Int’l flights,See details,"Studentemail ",While enrolled,https://www.emirates.com/in/english/plan-book/fare-types/student-fares/,False
 Pizza Hut,Food/Dining,"Pizza, combos",See details,Studentemail,While enrolled,https://www.pizzahut.co.in/,True
 Domino’s Pizza,Food/Dining,"Pizza, combos, meals",See details,Studentemail,While enrolled,https://www.dominos.co.in/,True
-McDonald’s,Food/Dining,Meals/snacks,See details,Studentemail,While enrolled,https://www.mcdonaldsindia.com/,True
+McDonald’s,Food/Dining,Meals/snacks,See details,Studentemail,While enrolled,https://www.mcdonaldsindia.com/,False
 Croma,Hardware,Electronics/Accessories,See details,Studentemail,While enrolled,https://www.croma.com/,False
 Nykaa,Wellbeign,Beauty & personal care,See details,Studentemail,While enrolled,https://www.nykaa.com/,False
 BookMyShow,Entertainment,Movie/event tickets,See details,Studentemail,While enrolled,https://in.bookmyshow.com/,False
